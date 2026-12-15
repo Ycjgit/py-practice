@@ -1,0 +1,8 @@
+# 项目依赖清单：用到什么就在这里加一行，然后执行
+#   python -m pip install -r requirements.txt
+#
+# 示例（先注释掉，需要时删掉行首的 # 即可）：
+# requests       # 发 HTTP 请求
+# pandas         # 表格数据处理
+# matplotlib     # 画图
+# python-can     # 汽车 CAN 总线通信（新能源测试常用）
